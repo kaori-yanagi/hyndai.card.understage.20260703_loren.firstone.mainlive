@@ -14,7 +14,7 @@ function Schedule() {
         <div>
           <FaClock className="mb-4 mx-auto text-4xl" />
           <h3 className="mb-2 text-center text-xl">TIME</h3>
-           <p className="text-center">7:00 PM</p>
+           <p className="text-center">8:00 PM</p>
         </div>
 
         <div>
