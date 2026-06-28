@@ -17,16 +17,21 @@ function Hero() {
 
       {/* Content */}
       <div className="relative z-10 flex min-h-screen flex-col items-center justify-center px-6 text-center text-white">
-        <motion.h1
-          initial={{ opacity: 0, y: 60 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1 }}
-          className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-light leading-tight tracking-[0.08em] md:tracking-[0.2em]"
-        >
-          Hyundai Card
-          <br />
-          Understage
-        </motion.h1>
+<motion.h1
+  initial={{ opacity: 0, y: 60 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ duration: 1 }}
+  className="
+    text-4xl sm:text-5xl md:text-7xl lg:text-8xl
+    font-light
+    leading-tight
+    tracking-[0.08em] md:tracking-[0.2em]
+    pt-12 sm:pt-0
+  ">
+  Hyundai Card
+  <br />
+  Understage
+</motion.h1>
 <p className="text-3xl sm:text-4xl md:text-6xl font-black uppercase tracking-[0.25em] mt-10">
   LØREN
 </p>
