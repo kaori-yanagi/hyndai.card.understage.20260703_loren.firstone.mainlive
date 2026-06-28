@@ -56,7 +56,7 @@ function Hero() {
           </p>
 
           <p className="text-2xl sm:text-3xl md:text-4xl font-light">
-            7:00 PM
+         8:00 PM
           </p>
         </motion.div>
 
