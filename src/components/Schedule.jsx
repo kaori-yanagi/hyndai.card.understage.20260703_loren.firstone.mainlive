@@ -8,7 +8,7 @@ function Schedule() {
         <div>
           <FaCalendarAlt className="mb-4 mx-auto text-4xl" />
           <h3 className="mb-2 text-center text-xl">DATE</h3>
-          <p className="text-center">2026.7.3 SAT</p>
+          <p className="text-center">2026.7.3 FRI</p>
         </div>
 
         <div>
