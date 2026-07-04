@@ -66,7 +66,7 @@ function Hero() {
           whileTap={{ scale: 0.95 }}
           className="mt-10 border border-white px-6 py-3 md:px-10 md:py-4 text-sm md:text-base uppercase tracking-[0.15em] transition hover:bg-white hover:text-black"
         ><a href="https://ticket.yes24.com/Pages/English/Perf/FnPerfDeail.aspx?IdPerf=58807" target="_blank" rel="noopener noreferrer">
-          TICKET | YES24
+          TICKET Sales Ended | YES24
         </a>
         </motion.button>
 

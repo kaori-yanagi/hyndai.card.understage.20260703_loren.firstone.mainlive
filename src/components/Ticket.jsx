@@ -15,7 +15,8 @@ function Ticket() {
         </h2>
 
         <p className="text-sm md:text-lg tracking-[0.35em] uppercase">
-          View Details
+     
+          Event Ended
           <span className="ml-2 inline-block transition-transform duration-300 group-hover:translate-x-1">
             ↗
           </span>
